@@ -1,0 +1,37 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><style>
+@page{size:A4;margin:15mm}*{box-sizing:border-box}
+body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1a1f2b;font-size:10pt;line-height:1.5;margin:0}
+h2{color:#0b2545;font-size:13pt;border-bottom:2px solid #0b2545;padding-bottom:3px;margin-top:18px}
+.cover{background:linear-gradient(135deg,#0b2545,#1b3a6b);color:#fff;padding:24px;border-radius:11px}
+.cover h1{color:#fff;font-size:19pt;margin:8px 0 4px}.cover .s{color:#cbd8ea;font-size:10pt}
+.score{display:inline-block;background:#c1121f;color:#fff;font-weight:700;padding:6px 15px;border-radius:22px;font-size:11pt;margin-top:10px}
+code,.mono{font-family:SF Mono,Menlo,monospace;font-size:8.6pt}code{background:#eef2f7;padding:1px 5px;border-radius:4px;word-break:break-all}
+table{width:100%;border-collapse:collapse;margin:6px 0;font-size:9pt}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid #e3e9f1;vertical-align:top}
+th{background:#0b2545;color:#fff}td.w{color:#c1121f;font-weight:700;width:38px}tr:nth-child(even) td{background:#f6f8fb}
+.k{background:#fff8e6;border:1px solid #f0d281;border-left:5px solid #e6a817;border-radius:9px;padding:11px 14px;margin:9px 0}
+.pill{display:inline-block;background:#eef2f7;border-radius:10px;padding:1px 7px;font-size:8pt;margin:1px}
+.grid{display:flex;gap:10px}.grid>div{flex:1}
+</style></head><body>
+<div class="cover"><div style="font-size:8.5pt;letter-spacing:1px">APK ANALYZER PRO v4.0 — KRIMINALISTIK HISOBOT</div>
+<h1>com.intellinews.app</h1>
+<div class="s">testapkfor_work_interview.apk · 2158 KB · min SDK 26 / target 35</div>
+<div class="score">TAHDID: 85/100 — KRITIK</div></div>
+<div class="k"><b>Ma'lum kampaniya:</b> IntelliNews SMS-stealer (UZ, 'yo'l hodisasi' lure)<br>
+        Haqiqiy AES-256 kalit: <code>00o0o0o0o0o0ooo0o0oo000oo000oo00</code> · IV: <code>o0ooo000o0o0o00o</code><br>
+        <span style="font-size:9pt">Haqiqiy AES kaliti obfuscatsiya (0/o tokenlar) orqasidan tiklandi; decoy kalitlar fosh qilindi.</span></div>
+<h2>1. Xatti-harakatlar (imkoniyatlar)</h2>
+<table><tr><th>Ball</th><th>Imkoniyat</th><th>MITRE</th><th>Dalil</th></tr><tr><td class='w'>22</td><td>SMS/OTP real-vaqt ushlash</td><td class='mono'>T1636.004</td><td class='mono'>ruxsat:RECEIVE_SMS</td></tr><tr><td class='w'>15</td><td>Bildirishnoma o'g'irlash (NotificationListener)</td><td class='mono'>T1517</td><td class='mono'>bind:BIND_NOTIFICATION_LISTENER_SERVICE</td></tr><tr><td class='w'>10</td><td>SMS o'qish/ushlash API'lari</td><td class='mono'>T1636.004</td><td class='mono'>api:getOriginatingAddress</td></tr><tr><td class='w'>8</td><td>Boot da avto-ishga tushish</td><td class='mono'>T1624.001</td><td class='mono'>ruxsat:RECEIVE_BOOT_COMPLETED</td></tr><tr><td class='w'>8</td><td>Ilova ikonkasini yashirish</td><td class='mono'>T1628.002</td><td class='mono'>api:setComponentEnabledSetting</td></tr><tr><td class='w'>4</td><td>O'rnatilgan ilovalar ro'yxati</td><td class='mono'>T1418</td><td class='mono'>ruxsat:QUERY_ALL_PACKAGES</td></tr><tr><td class='w'>·</td><td>TLS tekshiruvi (custom TrustManager)</td><td class='mono'>T1521</td><td class='mono'>api:checkServerTrusted</td></tr><tr><td class='w'>·</td><td>Shifrlash ishlatilishi</td><td class='mono'>T1573</td><td class='mono'>api:SecretKeySpec</td></tr><tr><td class='w'>·</td><td>Bufer o'qish</td><td class='mono'>T1414</td><td class='mono'>api:getPrimaryClip</td></tr></table>
+<p><b>MITRE ATT&CK:</b> <code>T1418, T1517, T1624.001, T1628.002, T1636.004</code></p>
+<h2>2. Ruxsatlar</h2><p><span class='pill'>INTERNET</span> <span class='pill'>RECEIVE_SMS</span> <span class='pill'>READ_SMS</span> <span class='pill'>CALL_PHONE</span> <span class='pill'>READ_PHONE_STATE</span> <span class='pill'>POST_NOTIFICATIONS</span> <span class='pill'>FOREGROUND_SERVICE</span> <span class='pill'>FOREGROUND_SERVICE_SPECIAL_USE</span> <span class='pill'>QUICKBOOT_POWERON</span> <span class='pill'>RECEIVE_BOOT_COMPLETED</span> <span class='pill'>QUERY_ALL_PACKAGES</span> <span class='pill'>com.intellinews.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</span> </p>
+<h2>3. Shubhali infratuzilma / IOC</h2>
+<div class="grid">
+<div><b>Shubhali domen / WebSocket</b><table><tr><td class='mono'>manul-mm7alqqq1.co</td></tr><tr><td class='mono'>socket-917zmma.co</td></tr><tr><td class='mono'>ws://socket-917zmma.co/connection</td></tr></table></div>
+<div><b>IP / Telegram</b><table><tr><td>—</td></tr></table></div></div>
+<h2>4. Fayl</h2><table>
+<tr><td>SHA-256</td><td class="mono">55e12322fd87775756c92ea7674edb1abd1306519e91b5c23d2b7112d60f689d</td></tr>
+<tr><td>Paket</td><td class="mono">com.intellinews.app</td></tr>
+<tr><td>Versiya</td><td class="mono">13.9.130.2 (1)</td></tr>
+<tr><td>Sertifikat</td><td class="mono">C=UZ, ST=cukbxycxfuvykcy, L=gwvlbmu, O=qjumhylu, OU=jhusgsydgs, CN=hlvfnejjhtzdg · dsa_with_SHA256</td></tr>
+<tr><td>Xavfli API'lar</td><td class="mono">setComponentEnabledSetting, getDeviceId, AccessibilityService, NotificationListenerService, ClipboardManager, X509TrustManager, getInstalledPackages, registerReceiver, TelephonyManager</td></tr></table>
+<p style="color:#8a97a8;font-size:8pt;margin-top:16px">Yaratildi: 2026-07-30 11:25 · APK Analyzer Pro v4.0</p>
+</body></html>

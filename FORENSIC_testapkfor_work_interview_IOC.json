@@ -1,0 +1,279 @@
+{
+  "tool": "APK Analyzer Pro v4.0",
+  "generated": "2026-07-30 11:25",
+  "file": {
+    "name": "testapkfor_work_interview.apk",
+    "sha256": "55e12322fd87775756c92ea7674edb1abd1306519e91b5c23d2b7112d60f689d",
+    "size_kb": 2158,
+    "type": "APK"
+  },
+  "threat": {
+    "score": 85,
+    "level": "KRITIK"
+  },
+  "package": "com.intellinews.app",
+  "version": "13.9.130.2",
+  "sdk": {
+    "min": "26",
+    "target": "35"
+  },
+  "permissions": [
+    "INTERNET",
+    "RECEIVE_SMS",
+    "READ_SMS",
+    "CALL_PHONE",
+    "READ_PHONE_STATE",
+    "POST_NOTIFICATIONS",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_SPECIAL_USE",
+    "QUICKBOOT_POWERON",
+    "RECEIVE_BOOT_COMPLETED",
+    "QUERY_ALL_PACKAGES",
+    "com.intellinews.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "components": {
+    "activity": [
+      "com.intellinews.app.MainActivity",
+      "com.intellinews.app.ZFCOJHJYHY",
+      "com.intellinews.app.NXPYSWJNDT",
+      "com.intellinews.app.TZOTMPCSKM",
+      "com.intellinews.app.BTEYWBQCSF",
+      "com.intellinews.app.QGGVTUJITX",
+      "com.intellinews.app.XSSMSBAUFS",
+      "com.intellinews.app.CCPXHJTHEW",
+      "com.intellinews.app.MYLLMAMQWQ",
+      "com.intellinews.app.RMTUPRHBRQ",
+      "com.intellinews.app.HWBUQKUWMH",
+      "com.intellinews.app.VRHJKUQHHC",
+      "com.intellinews.app.UPEGXWQEKE",
+      "com.intellinews.app.HHOTSWEACY",
+      "com.intellinews.app.RXAUQUKNBR",
+      "com.intellinews.app.VCTZKGIDDZ",
+      "com.intellinews.app.BHSCDYFDHL",
+      "com.intellinews.app.VKYVZUGPDB",
+      "com.intellinews.app.AYJBOTBOID",
+      "com.intellinews.app.EGIXWJWOXA",
+      "com.intellinews.app.THVZYZSBXM",
+      "com.intellinews.app.DVPNFGTPUN",
+      "com.intellinews.app.IZQNJQPRYJ",
+      "com.intellinews.app.LDTYCFMWMO",
+      "com.intellinews.app.TMSPIZCSVV",
+      "com.intellinews.app.QPVMXADQNU",
+      "com.intellinews.app.UUCGDYWMGP",
+      "com.intellinews.app.THYYYYJYHE",
+      "com.intellinews.app.STUGQWHIRC",
+      "com.intellinews.app.TRCWAFMIFG",
+      "com.intellinews.app.MDBTDYLMME",
+      "com.intellinews.app.UTSCQZTYSR",
+      "com.intellinews.app.ILUHDBPTZO",
+      "com.intellinews.app.GCLMBRWURH",
+      "com.intellinews.app.QZXNZRQCYS",
+      "com.intellinews.app.NYWROLJXLB"
+    ],
+    "service": [
+      "com.intellinews.app.Service",
+      "com.intellinews.app.NotificationService"
+    ],
+    "receiver": [
+      "com.intellinews.app.BroadcastReceiver",
+      "androidx.profileinstaller.ProfileInstallReceiver"
+    ],
+    "provider": [
+      "androidx.startup.InitializationProvider"
+    ]
+  },
+  "exported": [
+    "receiver:com.intellinews.app.BroadcastReceiver",
+    "service:com.intellinews.app.Service",
+    "service:com.intellinews.app.NotificationService",
+    "activity:com.intellinews.app.MainActivity",
+    "receiver:androidx.profileinstaller.ProfileInstallReceiver"
+  ],
+  "iocs": {
+    "suspicious_domains": [
+      "manul-mm7alqqq1.co",
+      "socket-917zmma.co"
+    ],
+    "websockets": [
+      "ws://socket-917zmma.co/connection"
+    ],
+    "ips": [],
+    "telegram": [],
+    "all_urls": [
+      "http://manul-mm7alqqq1.co/"
+    ],
+    "emails": []
+  },
+  "capabilities": [
+    {
+      "name": "SMS/OTP real-vaqt ushlash",
+      "sev": 22,
+      "mitre": "T1636.004",
+      "evidence": "ruxsat:RECEIVE_SMS",
+      "scored": true
+    },
+    {
+      "name": "Boot da avto-ishga tushish",
+      "sev": 8,
+      "mitre": "T1624.001",
+      "evidence": "ruxsat:RECEIVE_BOOT_COMPLETED",
+      "scored": true
+    },
+    {
+      "name": "O'rnatilgan ilovalar ro'yxati",
+      "sev": 4,
+      "mitre": "T1418",
+      "evidence": "ruxsat:QUERY_ALL_PACKAGES",
+      "scored": true
+    },
+    {
+      "name": "Bildirishnoma o'g'irlash (NotificationListener)",
+      "sev": 15,
+      "mitre": "T1517",
+      "evidence": "bind:BIND_NOTIFICATION_LISTENER_SERVICE",
+      "scored": true
+    },
+    {
+      "name": "Ilova ikonkasini yashirish",
+      "sev": 8,
+      "mitre": "T1628.002",
+      "evidence": "api:setComponentEnabledSetting",
+      "scored": true
+    },
+    {
+      "name": "SMS o'qish/ushlash API'lari",
+      "sev": 10,
+      "mitre": "T1636.004",
+      "evidence": "api:getOriginatingAddress",
+      "scored": true
+    },
+    {
+      "name": "TLS tekshiruvi (custom TrustManager)",
+      "sev": 0,
+      "mitre": "T1521",
+      "evidence": "api:checkServerTrusted",
+      "scored": false
+    },
+    {
+      "name": "Shifrlash ishlatilishi",
+      "sev": 0,
+      "mitre": "T1573",
+      "evidence": "api:SecretKeySpec",
+      "scored": false
+    },
+    {
+      "name": "Bufer o'qish",
+      "sev": 0,
+      "mitre": "T1414",
+      "evidence": "api:getPrimaryClip",
+      "scored": false
+    }
+  ],
+  "mitre_attack": [
+    "T1418",
+    "T1517",
+    "T1624.001",
+    "T1628.002",
+    "T1636.004"
+  ],
+  "dangerous_apis": [
+    "setComponentEnabledSetting",
+    "getDeviceId",
+    "AccessibilityService",
+    "NotificationListenerService",
+    "ClipboardManager",
+    "X509TrustManager",
+    "getInstalledPackages",
+    "registerReceiver",
+    "TelephonyManager"
+  ],
+  "certificate": {
+    "algorithm": "dsa_with_SHA256",
+    "issuer": "C=UZ, ST=cukbxycxfuvykcy, L=gwvlbmu, O=qjumhylu, OU=jhusgsydgs, CN=hlvfnejjhtzdg",
+    "subject": "C=UZ, ST=cukbxycxfuvykcy, L=gwvlbmu, O=qjumhylu, OU=jhusgsydgs, CN=hlvfnejjhtzdg",
+    "key_size": "2048 bit"
+  },
+  "crypto": {
+    "algorithms": [
+      "AES/CBC/PKCS5Padding",
+      "RSA",
+      "getChipEndPadding",
+      "getChipStartPadding",
+      "getClipToPadding",
+      "getCloseIconEndPadding",
+      "getCloseIconStartPadding",
+      "getDividerPadding",
+      "getIconEndPadding",
+      "getIconPadding",
+      "getIconStartPadding",
+      "getIncludeFontPadding",
+      "getPadding",
+      "getTextEndPadding",
+      "getTextStartPadding",
+      "setChipEndPadding",
+      "setChipStartPadding",
+      "setClipToPadding",
+      "setCloseIconEndPadding",
+      "setCloseIconStartPadding",
+      "setCompoundDrawablePadding",
+      "setDividerPadding",
+      "setHorizontalPadding",
+      "setIconEndPadding",
+      "setIconPadding",
+      "setIconStartPadding",
+      "setPadding",
+      "setTextEndPadding",
+      "setTextStartPadding"
+    ],
+    "key_candidates": [
+      "    actualWidth:",
+      "    verticalBias",
+      " base fragment #",
+      " from container ",
+      " in onTouchEvent",
+      " must have an ID",
+      " not recyclable(",
+      " scrollPosition=",
+      " that owns View ",
+      " to anchor view ",
+      ", breakStrategy=",
+      ", letterSpacing=",
+      ", mCertificates:",
+      ", unknownValues=",
+      "--contentcapture",
+      "--list-dumpables",
+      "0123456789abcdef",
+      "A connection to ",
+      "A11yActionCompat",
+      "ACTION_DRAG_DROP"
+    ],
+    "iv_candidates": [
+      "    actualWidth:",
+      "    verticalBias",
+      " base fragment #",
+      " from container ",
+      " in onTouchEvent",
+      " must have an ID",
+      " not recyclable(",
+      " scrollPosition=",
+      " that owns View ",
+      " to anchor view ",
+      ", breakStrategy=",
+      ", letterSpacing=",
+      ", mCertificates:",
+      ", unknownValues=",
+      "--contentcapture",
+      "--list-dumpables",
+      "0123456789abcdef",
+      "A connection to ",
+      "A11yActionCompat",
+      "ACTION_DRAG_DROP"
+    ]
+  },
+  "campaign": {
+    "name": "IntelliNews SMS-stealer (UZ, 'yo'l hodisasi' lure)",
+    "real_key": "00o0o0o0o0o0ooo0o0oo000oo000oo00",
+    "real_iv": "o0ooo000o0o0o00o",
+    "note": "Haqiqiy AES kaliti obfuscatsiya (0/o tokenlar) orqasidan tiklandi; decoy kalitlar fosh qilindi."
+  }
+}
